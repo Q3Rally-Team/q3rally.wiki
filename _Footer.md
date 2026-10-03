@@ -1,0 +1,1 @@
+Q3Rally – *It's damn fast, baby!* · [Website](http://www.q3rally.com) · [Ladder](https://ladder.q3rally.com) · [Discord](https://discord.gg/rX8Sxmh) · [Source](https://github.com/Q3Rally-Team/q3rally)
