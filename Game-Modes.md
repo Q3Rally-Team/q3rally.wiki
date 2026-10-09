@@ -32,6 +32,7 @@ The server variable `g_gametype` sets the mode. Non-team modes use the values 0�
 | 20 | **CTF4** | Capture the Flag with **four** teams (red, blue, green, yellow), with coloured HUD messages and per-team announcer cues. |
 | 21 | **Domination** | Hold control points (sigils). Your team scores every `g_dominationScoreInterval` ms (default 10 s) for each point it holds. |
 | 22 | **King of the Hill** | Hold the hill zone uncontested to earn points. Ties can go into overtime. |
+| 23 | **Autoball** 🧪 | Car football: drive the ball into the other team's goal. Turbo instead of weapons, demolitions at full speed, golden goal on a tie. See [Autoball](Autoball). *Development build* |
 
 ## Scoring summary
 
@@ -45,6 +46,7 @@ The server variable `g_gametype` sets the mode. Non-team modes use the values 0�
 | CTF / CTF4 | Capture limit | +2 (carrier kill) | — |
 | Domination | Score or time limit | +1 | — |
 | King of the Hill | Score limit (`g_kothScoreWin`, default 100) | no team points | — |
+| Autoball 🧪 | Goal limit (`capturelimit`) or time limit, golden goal on a tie | demolition +10 personal points | — |
 
 ## King of the Hill in detail
 
@@ -53,6 +55,16 @@ The server variable `g_gametype` sets the mode. Non-team modes use the values 0�
 * Retaking full control after an enemy contest gives `g_kothPtsDefend` (default 3).
 * Dead players respawn in waves (`g_kothRespawnWave`, default 5 s).
 * **Overtime:** if the match ends in a tie, the team that owns the hill must hold it uncontested for `g_kothOvertimeHoldTime` (default 10 s) with at least one teammate inside.
+
+## Autoball in detail 🧪
+
+* A goal counts when the **whole ball** is over the line. Every goal is +1 for the team and +100 for the scorer; assists, saves and shots give personal points.
+* Cars start every play frozen on their kick-off spots; the whistle releases them.
+* No weapons unless `g_autoballWeapons 1`. Only turbo pickups stay in the arena.
+* Ramming an opponent while burning turbo at 110 km/h or more (`g_autoballDemoSpeed`) wrecks their car.
+* Mutators: up to three balls, ball size and ball gravity.
+
+Everything else is on the [Autoball](Autoball) page.
 
 ## Track variants
 

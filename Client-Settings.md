@@ -45,6 +45,16 @@ More in [Ghosts and Ghost Race](Ghosts-and-Ghost-Race).
 | `cg_derbyVehicleHudScale` | 1.0 | Size of the damage display |
 | `cg_derbyVehicleHudRoof` | 1 | Show the roof in the damage display |
 
+## Autoball 🧪
+
+| Cvar / command | Default | Description |
+|---|:---:|---|
+| `ballcam` | | Command: toggles the ball camera. Bind it, e.g. `\bind c ballcam`. |
+| `cg_autoballCam` | 0 | Ball camera on/off (what `ballcam` toggles) |
+| `cg_autoballIndicator` | 1 | Arrow at the screen edge pointing to the ball when it is off-screen |
+| `cg_autoballShake` | 1 | Camera shake on goal explosions. `0` off, higher values shake more. |
+| `cg_autoballPredict` | 0 | Experimental client prediction against the ball. Leave it off online. |
+
 ## Memory
 
 If the game crashes while loading big maps with a `Z_Malloc` or `Hunk_Alloc` error, give it more memory:

@@ -34,6 +34,7 @@ These configs are in the `baseq3r` folder. Use one as is, or copy it and adjust 
 | `q3r_ctf.cfg` | Capture the Flag |
 | `q3r_ctf4.cfg` | Four-team CTF |
 | `q3r_dom.cfg` | Domination |
+| `q3r_autoball.cfg` | Autoball 🧪 |
 | `server_racing_modes_rotation.cfg` | Mixed rotation of race modes |
 | `server_mixed_combat_rotation.cfg` | Mixed rotation of combat modes |
 | `server_ctf_rotation.cfg` | CTF rotation |
@@ -159,3 +160,4 @@ In **v0.7c** every gametype got a fixed number. Non-team modes kept their old nu
 | CTF4 | 11 | 12 | **20** |
 | Domination | 12 | 13 | **21** |
 | King of the Hill | — | 14 | **22** |
+| Autoball 🧪 | — | — | **23** |

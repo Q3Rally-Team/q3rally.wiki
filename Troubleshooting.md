@@ -40,6 +40,12 @@ The `g_gametype` numbers changed in **v0.7c**. Old configs for team modes have t
 * Ghosts are stored **per track variant**. A reversed or shorter version of the same map has its own ghosts.
 * Check that `baseq3r/ghosts/` in your data directory is writable.
 
+## Autoball: no ball, or the match doesn't start 🧪
+
+* The console shows `AUTOBALL: this map has … red / … blue autoball_goal`: the map is missing the ball or a goal. See [Game Mode Entities → Autoball](Game-Mode-Entities#autoball-).
+* The ball feels wrong or a warning about the Bullet backend appears: set `g_scriptedObjectBullet 1`.
+* No bots join: the map needs an `.aas` file.
+
 ## Still stuck?
 
 Ask on [Discord](https://discord.gg/rX8Sxmh) or [open an issue](https://github.com/Q3Rally-Team/q3rally/issues) on GitHub. Include your operating system, the game version, and the last lines of the console output.

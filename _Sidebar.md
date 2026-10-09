@@ -4,6 +4,7 @@
 * [Installation](Installation)
 * [Controls](Controls)
 * [Game Modes](Game-Modes)
+* [Autoball](Autoball) 🧪
 * [Vehicles](Vehicles)
 * [Weapons and Powerups](Weapons-and-Powerups)
 * [Maps](Maps)

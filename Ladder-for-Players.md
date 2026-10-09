@@ -11,6 +11,7 @@ At the end of every match on a ladder-enabled server, the results are uploaded a
 * Kills and deaths (combat and armed race modes)
 * Flag captures and assists (CTF modes)
 * Control-point and hill times (Domination / King of the Hill)
+* 🧪 Goals, assists, saves, shots and demolitions (Autoball)
 * The car you drove
 
 Bots are included in the match data but marked as bots.

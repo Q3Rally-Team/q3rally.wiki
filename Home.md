@@ -2,7 +2,7 @@
 
 **Q3Rally – *It's damn fast, baby!***
 
-Q3Rally is a free, standalone car combat and racing game built on the [ioquake3](https://ioquake3.org) engine. You can do clean lap racing, armed races, demolition derbies, and team modes like Capture the Flag and King of the Hill, all behind the wheel.
+Q3Rally is a free, standalone car combat and racing game built on the [ioquake3](https://ioquake3.org) engine. You can do clean lap racing, armed races, demolition derbies, and team modes like Capture the Flag, King of the Hill and car football (Autoball 🧪), all behind the wheel.
 
 This wiki covers the current release, **v0.7d**. Features marked **🧪 Development build** already exist in the `master` branch but are not part of a release yet.
 
@@ -15,6 +15,7 @@ This wiki covers the current release, **v0.7d**. Features marked **🧪 Developm
 | [Installation](Installation) | Download, system requirements, where your settings and ghosts are stored |
 | [Controls](Controls) | Default key bindings and what every action does |
 | [Game Modes](Game-Modes) | Every game mode and how scoring works |
+| [Autoball](Autoball) 🧪 | Car football: rules, points, tips, mutators |
 | [Vehicles](Vehicles) | The 13 cars and what they're good at |
 | [Weapons and Powerups](Weapons-and-Powerups) | Front weapons, rear weapons, secondary fire, powerups |
 | [Maps](Maps) | Race tracks and combat arenas that ship with the game |
@@ -28,7 +29,7 @@ This wiki covers the current release, **v0.7d**. Features marked **🧪 Developm
 | Page | What you'll find |
 |---|---|
 | [Dedicated Server](Dedicated-Server) | Starting a server, example configs, map rotations, Docker |
-| [Server Configuration](Server-Configuration) | Server cvar reference: racing, derby, domination, KOTH, weather, physics |
+| [Server Configuration](Server-Configuration) | Server cvar reference: racing, derby, domination, KOTH, Autoball, weather, physics |
 | [Ladder Server Setup](Ladder-Server-Setup) | Reporting match results to the Q3Rally Ladder |
 
 ## 🛠️ For Mappers & Modders
@@ -38,7 +39,7 @@ This wiki covers the current release, **v0.7d**. Features marked **🧪 Developm
 | [Mapping: Getting Started](Mapping-Getting-Started) | Q3RallyRadiant, the gamepack, compiling, file layout |
 | [Arena Files](Arena-Files) | Registering your map and its supported game modes |
 | [Race Track Entities](Race-Track-Entities) | Start/finish, checkpoints, sprint tracks, track variants, worldspawn keys |
-| [Game Mode Entities](Game-Mode-Entities) | CTF, CTF4, Domination and King of the Hill setup |
+| [Game Mode Entities](Game-Mode-Entities) | CTF, CTF4, Domination, King of the Hill and Autoball setup |
 | [Surfaces and Shaders](Surfaces-and-Shaders) | Surface types for grip, skidmarks and particles |
 | [Weather](Weather) | Rain and snow volumes, dynamic weather |
 | [Physics Props](Physics-Props) | Movable and destructible objects with `rally_scripted_object` |

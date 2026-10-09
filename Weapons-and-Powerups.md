@@ -52,7 +52,7 @@ Rear weapons fire **backwards** with **rear attack** (default `Keypad Ins`). Pre
 
 | Powerup | Duration | Effect |
 |---|:---:|---|
-| Turbo | 5 s | Afterburner: more acceleration and top speed |
+| Turbo | 5 s | Afterburner: more acceleration and top speed. In [Autoball](Autoball) 🧪 every car starts with 5 s of turbo, and turbo pickups are the only items. |
 | Quad Damage | 30 s | Weapon damage multiplied (server setting `g_quadfactor`) |
 | Environment Suit | 30 s | Protects against lava, acid and other hazards |
 | Haste | 30 s | Faster fire rate |

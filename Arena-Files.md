@@ -83,6 +83,7 @@ List all supported modes, separated by spaces.
 | `q3r_ctf4` | Four-team CTF |
 | `q3r_dom` | Domination |
 | `q3r_koth` | King of the Hill |
+| `q3r_autoball` | Autoball 🧪 (needs a ball and two goals, see [Game Mode Entities](Game-Mode-Entities#autoball-)) |
 
 > ⚠️ **King of the Hill:** only add `q3r_koth` once the map really contains a `trigger_koth_hill`. Maps without a valid hill are rejected at match start.
 

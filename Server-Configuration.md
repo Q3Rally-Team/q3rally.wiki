@@ -12,7 +12,7 @@ Reference for the Q3Rally-specific server cvars. Put them in your server config 
 | `laplimit` | 5 | Number of laps. `0` uses the map's own lap count. Sprint maps always run 1 lap. |
 | `timelimit` | 0 | Time limit in minutes (`0` = none) |
 | `fraglimit` | — | Frag limit for DM modes |
-| `capturelimit` | 8 | Capture limit for CTF modes |
+| `capturelimit` | 8 | Capture limit for CTF modes, goal limit in Autoball 🧪 |
 | `g_useFuel` | 1 | `0` turns fuel consumption off |
 
 ## Racing
@@ -68,6 +68,46 @@ Reference for the Q3Rally-specific server cvars. Put them in your server config 
 | `g_kothPtsDefend` | 3 | Bonus for regaining uncontested control after an enemy contest |
 | `g_kothOvertime` | 1 | Overtime when the match ends in a tie |
 | `g_kothOvertimeHoldTime` | 10000 | Uncontested hold time needed to win overtime, in ms |
+
+## Autoball 🧪
+
+*Development build.* See [Autoball](Autoball). Needs `g_scriptedObjectBullet 1` (the default). A ready-made config is `q3r_autoball.cfg`.
+
+**Match**
+
+| Cvar | Default | Description |
+|---|:---:|---|
+| `g_autoballKickoffDelay` | 3 | Seconds the cars are frozen at kick-off (0–10) |
+| `g_autoballGoalDelay` | 4 | Seconds from a goal to the next kick-off (1–15) |
+| `g_autoballStartTurbo` | 5000 | Stored turbo after every spawn, in ms |
+| `g_autoballDemoSpeed` | 110 | km/h a turbo-burning car needs for a demolition |
+| `g_autoballGoalPush` | 2200 | Strength of the goal explosion that pushes cars away |
+| `g_autoballWeapons` | 0 | `1` keeps weapons and weapon pickups. Latched. |
+
+**Ball physics** (changes apply immediately)
+
+| Cvar | Default | Description |
+|---|:---:|---|
+| `g_autoballImpactScale` | 1.6 | How hard car hits launch the ball (0–2) |
+| `g_autoballVerticalScale` | 0.45 | Flattens shots: `1` = full upward share of the contact, lower = flatter (0–1) |
+| `g_autoballLift` | 0.15 | Minimum upward share of every hit, so the ball leaves the ground (0–0.9) |
+| `g_autoballMass` | 400 | Ball mass (a car is about 1400) |
+| `g_autoballElasticity` | 0.6 | Bounciness (0–1) |
+
+**Mutators** (not saved in `q3config_server.cfg`, set them in your config)
+
+| Cvar | Default | Description |
+|---|:---:|---|
+| `g_autoballBalls` | 1 | Number of match balls (1–3). Latched. |
+| `g_autoballBallScale` | 1 | Ball size (0.5–2). Latched. |
+| `g_autoballBallGravity` | 1 | Gravity for the ball only (0.1–2) |
+
+**Logging and debugging**
+
+| Cvar | Default | Description |
+|---|:---:|---|
+| `g_autoballStats` | 0 | `1` writes a sample line per second to `games.log` for `tools/autoball/analyze_log.py` |
+| `g_autoballDebug` | 0 | `1` prints touches, shots, saves and demolition checks, `2` also bot roles |
 
 ## Weather 🧪
 

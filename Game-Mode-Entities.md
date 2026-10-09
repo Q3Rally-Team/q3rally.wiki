@@ -1,6 +1,6 @@
 # Game Mode Entities
 
-Entities for the team and objective modes. Weapons, items and normal spawn points work exactly as in Quake III.
+Entities for the team and objective modes, including Autoball 🧪. Weapons, items and normal spawn points work exactly as in Quake III.
 
 ## Spawn points
 
@@ -55,6 +55,42 @@ Place all **four** flags and spawn sets. In the `.arena` file use `q3r_ctf4` and
 | `indicatorHeight` | 24 | Height of the HUD/world indicator above the top of the hill |
 
 > ⚠️ A KOTH map needs **exactly one** `trigger_koth_hill` with a real (non-zero) volume. Otherwise the match doesn't start and the console shows `KOTH ERROR: map … needs exactly one non-degenerate trigger_koth_hill`. Only add `q3r_koth` to the `.arena` file once the hill is in place.
+
+## Autoball 🧪
+
+*Development build.* Car football, see [Autoball](Autoball).
+
+| Entity | Description |
+|---|---|
+| `autoball_ball` | The ball. **Exactly one** per map. Its origin is the centre kick-off spot; the ball is put back here at every kick-off. |
+| `autoball_goal` | **Brush entity** (use `common/trigger`) for the goal volume, one per team. It is never solid, the ball rolls into it. |
+| `team_CTF_redplayer` / `team_CTF_blueplayer` | Kick-off spots. All cars are put here at every kick-off. |
+| `team_CTF_redspawn` / `team_CTF_bluespawn` | Respawn points after a demolition |
+| `rally_item_turbo` | Turbo pickups, the only items left in Autoball. `count` = turbo in ms, `wait` = respawn time in seconds. |
+
+| Key on `autoball_goal` | Default | Description |
+|---|:---:|---|
+| `team` | red | Team that **defends** this goal. A ball entering the red goal counts for blue. |
+
+| Key on `autoball_ball` | Default | Description |
+|---|:---:|---|
+| `radius` | 75 | Ball radius in units. The default model is made for 75. |
+| `mass` | 400 | Ball mass (a car is about 1400). Default from `g_autoballMass`. |
+| `elasticity` | 0.6 | Bounciness, 0–1. Default from `g_autoballElasticity`. |
+| `friction` / `rolling_friction` | 0.4 / 0.02 | Surface grip / how fast a rolling ball slows down |
+| `vehicle_impact_scale` | 1.6 | Shot strength 0–2. Default from `g_autoballImpactScale`. |
+| `vehicle_vertical_scale` | 0.45 | Flattens car hits, 0–1. Car contacts point 35–45° up; 0.45 gives about 20°. Default from `g_autoballVerticalScale`. |
+| `vehicle_lift` | 0.15 | Minimum upward share of every car hit, 0–0.9. Default from `g_autoballLift`. |
+| `max_speed` | 3000 | Speed cap in units/s |
+| `model` | `models/autoball/ball.md3` | Ball model |
+
+> ℹ️ Map keys override the defaults. If one of the tuning cvars (`g_autoballImpactScale`, `g_autoballVerticalScale`, `g_autoballLift`, `g_autoballMass`, `g_autoballElasticity`) is **changed** while the map runs, the new value applies to every ball and overrides the map keys.
+
+> ⚠️ Start the goal brush **one ball radius (75 units) behind the goal line**. The game checks the ball's centre, so the whole ball has to be over the line.
+
+* `.arena` keyword: `q3r_autoball`. Entity `gametype` key: `autoball`.
+* If the ball or a goal is missing, the console shows `AUTOBALL: this map has … red / … blue autoball_goal`.
+* Bots need an `.aas` file. Layout tips are on the [Autoball](Autoball#-building-an-autoball-map) page.
 
 ## Demolition Derby and Last Car Standing
 

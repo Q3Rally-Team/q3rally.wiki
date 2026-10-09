@@ -67,9 +67,9 @@ Details: [Race Track Entities](Race-Track-Entities).
 ## Checklist: a combat or team map
 
 1. Spawn points, weapons, ammo and items as in Quake III.
-2. Mode-specific entities: flags, sigils or the hill, see [Game Mode Entities](Game-Mode-Entities).
+2. Mode-specific entities: flags, sigils, the hill, or ball and goals for Autoball 🧪, see [Game Mode Entities](Game-Mode-Entities).
 3. An `.aas` file for bots.
-4. `.arena` file with the matching modes (`q3r_dm`, `q3r_ctf`, `q3r_dom`, `q3r_koth`…).
+4. `.arena` file with the matching modes (`q3r_dm`, `q3r_ctf`, `q3r_dom`, `q3r_koth`, `q3r_autoball`…).
 
 ## Worldspawn settings
 

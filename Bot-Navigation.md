@@ -9,6 +9,10 @@ If a map has any `bot_path_node`s for the current variant, the ghost fallback is
 
 Combat bots in DM and team modes use the classic Quake III `.aas` navigation. Build it with `bspc` (see [Mapping: Getting Started](Mapping-Getting-Started#compiling)).
 
+## Autoball bots 🧪
+
+In [Autoball](Autoball) bots don't follow routes. They steer straight at the ball, a defensive spot or a turbo pickup, depending on their role (attack, defend, support). The map still needs an `.aas` file, because the bot code won't start without one. `g_autoballDebug 2` prints the role changes.
+
 ## `bot_path_node`
 
 A **point entity** marking one waypoint of a route. Bots drive from node to node in `order`, and after the last node they continue with the first one.

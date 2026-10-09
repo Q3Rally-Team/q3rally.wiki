@@ -69,7 +69,13 @@ hydrant
 | `rolling_friction` | 0 – 1 | Resistance against rolling |
 | `spinning_friction` | 0 – 1 | Resistance against spinning |
 | `inertia_shape` | `box` | Shape used for rotation physics: `box`, `sphere`, `cylinder_x`, `cylinder_y`, `cylinder_z` |
-| `vehicle_impact_scale` | 0 – 1 | How strongly cars push the prop |
+| `vehicle_impact_scale` | 0 – 2 | How strongly cars push the prop (🧪 up to 2) |
+| `radius` 🧪 | units | Makes the prop a ball: centred bounds, sphere collision and sphere inertia. Overrides `mins`/`maxs`. |
+| `collision_shape` 🧪 | `auto` / `box` / `sphere` | Forces the collision shape |
+| `vehicle_vertical_scale` 🧪 | 0 – 1 (1) | Flattens car hits: scales the upward share of the contact |
+| `vehicle_lift` 🧪 | 0 – 0.9 (0) | Minimum upward share of every car hit |
+| `max_speed` 🧪 | units/s (0 = none) | Speed cap |
+| `never_sleep` 🧪 | 0 / 1 | `1` keeps the prop simulated even when it lies still |
 | `weapon_impact_scale` | 0 – 5 | How strongly weapons push the prop |
 | `health` | 0 = indestructible | Damage the prop can take before it's destroyed |
 | `mins` / `maxs` | | Collision box in local coordinates. Make it fit the visible model. |
@@ -86,6 +92,8 @@ hydrant
 Dynamic props are simulated on the server in fixed steps and sent to all clients. Collision uses a simplified shape, not the full render mesh. If no collision hull can be built from the model, the `mins`/`maxs` box is used. Always set `mins` and `maxs` so they match the visible model.
 
 ## Tips
+
+* The [Autoball](Autoball) ball 🧪 is a physics prop too (`autoball_ball`); its keys are the same as above.
 
 * Use **static** props for heavy obstacles that shouldn't move, and **dynamic** props for cones, barrels and boxes.
 * Don't overdo it. Every dynamic prop costs server time and bandwidth.
