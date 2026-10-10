@@ -81,6 +81,7 @@ Reference for the Q3Rally-specific server cvars. Put them in your server config 
 | `g_autoballGoalDelay` | 4 | Seconds from a goal to the next kick-off (1–15) |
 | `g_autoballStartTurbo` | 5000 | Stored turbo after every spawn, in ms |
 | `g_autoballDemoSpeed` | 110 | km/h a turbo-burning car needs for a demolition |
+| `g_autoballIntro` | 1 | The first kick-off of a match waits 4 s longer for a camera flight over the arena (and for players still loading the map, up to 15 s) |
 | `g_autoballGoalPush` | 2200 | Strength of the goal explosion that pushes cars away |
 | `g_autoballWeapons` | 0 | `1` keeps weapons and weapon pickups. Latched. |
 

@@ -53,6 +53,9 @@ More in [Ghosts and Ghost Race](Ghosts-and-Ghost-Race).
 | `cg_autoballCam` | 0 | Ball camera on/off (what `ballcam` toggles) |
 | `cg_autoballIndicator` | 1 | Arrow at the screen edge pointing to the ball when it is off-screen |
 | `cg_autoballShake` | 1 | Camera shake on goal explosions. `0` off, higher values shake more. |
+| `cg_autoballTrail` | 1 | Glowing trail behind the ball above 100 km/h, in the colour of the last team that touched it; fire above 150 km/h |
+| `cg_autoballTVCam` | 1 | TV camera for spectators and wrecked cars waiting to respawn |
+| `cg_autoballIntro` | 1 | Camera flight over the arena before the first kick-off. `0` skips it. |
 | `cg_autoballPredict` | 0 | Experimental client prediction against the ball. Leave it off online. |
 
 ## Memory
