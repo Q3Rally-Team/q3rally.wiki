@@ -4,7 +4,7 @@
 
 Q3Rally is a free, standalone car combat and racing game built on the [ioquake3](https://ioquake3.org) engine. You can do clean lap racing, armed races, demolition derbies, and team modes like Capture the Flag, King of the Hill and car football (Autoball 🧪), all behind the wheel.
 
-The current stable game is **v0.8.5**, available through **Launcher v0.5.1**. The [v0.9 Preview](v0.9-Preview) covers the next release under review. Older pages may still use the **Development build** label.
+The latest game release is [**v0.9**](https://github.com/Q3Rally-Team/q3rally/releases/tag/v0.9). **Launcher v0.5.1** is available for Windows, Linux and macOS. See [Installation](Installation) and the [v0.9 guide](v0.9-Preview).
 
 ---
 
@@ -13,11 +13,11 @@ The current stable game is **v0.8.5**, available through **Launcher v0.5.1**. Th
 | Page | What you'll find |
 |---|---|
 | [Installation](Installation) | Install through the launcher and locate your saved data |
-| [v0.9 Preview](v0.9-Preview) | Next release changes for players and server operators |
+| [v0.9 guide](v0.9-Preview) | Changes for players and server operators |
 | [Controls](Controls) | Default key bindings and what every action does |
 | [Game Modes](Game-Modes) | Every game mode and how scoring works |
 | [Autoball](Autoball) 🧪 | Car football: rules, points, tips, mutators |
-| [Vehicles](Vehicles) | The 13 cars and what they're good at |
+| [Vehicles](Vehicles) | Cars, handling and vehicle setup |
 | [Weapons and Powerups](Weapons-and-Powerups) | Front weapons, rear weapons, secondary fire, powerups |
 | [Maps](Maps) | Race tracks and combat arenas that ship with the game |
 | [Ghosts and Ghost Race](Ghosts-and-Ghost-Race) | Racing against recorded laps, ghost files, ladder ghosts |

@@ -2,7 +2,7 @@
 
 **🏁 Players**
 * [Installation](Installation)
-* [v0.9 Preview](v0.9-Preview)
+* [v0.9 guide](v0.9-Preview)
 * [Controls](Controls)
 * [Game Modes](Game-Modes)
 * [Autoball](Autoball) 🧪

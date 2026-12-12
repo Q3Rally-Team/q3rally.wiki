@@ -12,8 +12,7 @@ The server variable `g_gametype` sets the mode. Non-team modes use the values 0â
 | 5 | **Elimination** | Lap racing with a knockout. When everyone else has completed a lap, the last driver still on that lap is **eliminated**. This repeats every lap until one driver is left. Weapons are off unless `g_eliminationWeapons 1`. |
 | 7 | **Sprint** | Point-to-point race from A to B. Always one lap. Needs a sprint map (one with `rally_start` and `rally_finish`). |
 | 8 | **Ghost Race** ðŸ§ª | Lap racing against a ghost, with no AI drivers. Cars don't collide with each other. See [Ghosts and Ghost Race](Ghosts-and-Ghost-Race). *Development build* |
-
-For the upcoming **Drag Race** mode (`g_gametype 9`), see [v0.9 Preview](v0.9-Preview#drag-race).
+| 9 | **Drag Race** | Equal-performance two-lane racing with practice, duels and tournaments. See the [v0.9 Drag Race guide](v0.9-Preview#drag-race). |
 
 ## Combat modes
 
