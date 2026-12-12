@@ -4,7 +4,7 @@
 
 Q3Rally is a free, standalone car combat and racing game built on the [ioquake3](https://ioquake3.org) engine. You can do clean lap racing, armed races, demolition derbies, and team modes like Capture the Flag, King of the Hill and car football (Autoball 🧪), all behind the wheel.
 
-This wiki covers the current release, **v0.7d**. Features marked **🧪 Development build** already exist in the `master` branch but are not part of a release yet.
+The current stable game is **v0.8.5**, available through **Launcher v0.5.1**. The [v0.9 Preview](v0.9-Preview) covers the next release under review. Older pages may still use the **Development build** label.
 
 ---
 
@@ -12,7 +12,8 @@ This wiki covers the current release, **v0.7d**. Features marked **🧪 Developm
 
 | Page | What you'll find |
 |---|---|
-| [Installation](Installation) | Download, system requirements, where your settings and ghosts are stored |
+| [Installation](Installation) | Install through the launcher and locate your saved data |
+| [v0.9 Preview](v0.9-Preview) | Next release changes for players and server operators |
 | [Controls](Controls) | Default key bindings and what every action does |
 | [Game Modes](Game-Modes) | Every game mode and how scoring works |
 | [Autoball](Autoball) 🧪 | Car football: rules, points, tips, mutators |
@@ -51,8 +52,8 @@ This wiki covers the current release, **v0.7d**. Features marked **🧪 Developm
 
 ## 🔗 Links
 
-* 🌐 Website: [q3rally.com](http://www.q3rally.com)
-* 🏆 Ladder: [ladder.q3rally.com](https://ladder.q3rally.com)
+* 🌐 Website: [q3rally.com](https://www.q3rally.com)
+* 🏆 Ladder: [Q3Rally Ladder](https://www.q3rally.com/ladder)
 * 💬 Discord: [discord.gg/rX8Sxmh](https://discord.gg/rX8Sxmh)
 * 📦 ModDB: [moddb.com/games/q3rally](https://www.moddb.com/games/q3rally)
 * 💻 Source code: [github.com/Q3Rally-Team/q3rally](https://github.com/Q3Rally-Team/q3rally)

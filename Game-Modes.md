@@ -13,6 +13,8 @@ The server variable `g_gametype` sets the mode. Non-team modes use the values 0â
 | 7 | **Sprint** | Point-to-point race from A to B. Always one lap. Needs a sprint map (one with `rally_start` and `rally_finish`). |
 | 8 | **Ghost Race** ðŸ§ª | Lap racing against a ghost, with no AI drivers. Cars don't collide with each other. See [Ghosts and Ghost Race](Ghosts-and-Ghost-Race). *Development build* |
 
+For the upcoming **Drag Race** mode (`g_gametype 9`), see [v0.9 Preview](v0.9-Preview#drag-race).
+
 ## Combat modes
 
 | `g_gametype` | Mode | How it works |

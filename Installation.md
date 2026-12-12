@@ -2,15 +2,15 @@
 
 ## Download
 
-Get the latest release from one of these places:
+Get the Q3Rally Launcher for your operating system and CPU from the [official downloads page](https://www.q3rally.com/downloads/) or [ModDB](https://www.moddb.com/games/q3rally/downloads). Windows and Linux builds are available for 32-bit and 64-bit x86. macOS builds are available for Intel and Apple Silicon.
 
-* **GitHub Releases:** [github.com/Q3Rally-Team/q3rally/releases](https://github.com/Q3Rally-Team/q3rally/releases)
-* **ModDB:** [moddb.com/games/q3rally](https://www.moddb.com/games/q3rally)
-* **Website:** [q3rally.com](http://www.q3rally.com)
+Extract the entire launcher ZIP, start the launcher, select the stable game version and choose **Install**. The launcher can also update, verify or repair the install. Q3Rally runs as a standalone game.
 
-Q3Rally is a **standalone game**, so you do **not** need Quake III Arena. Unpack the archive into a folder of your choice. The game data lives in the `baseq3r` folder next to the executable.
+For a manual installation, get the full game package from [GitHub Releases](https://github.com/Q3Rally-Team/q3rally/releases) and extract it to its own directory.
 
 ## Starting the game
+
+Use **Play** in the launcher. For a manual install, start the matching executable or app bundle.
 
 | Platform | Executable |
 |---|---|
@@ -28,13 +28,15 @@ On the first launch you'll see the **profile wizard**:
 
 Q3Rally runs on almost any hardware made in the last 20 years. You need:
 
-* A 64-bit Windows, Linux or macOS system (Apple Silicon is supported)
+* A supported Windows, Linux or macOS system. Choose a package that matches the operating system and CPU.
 * A graphics card with **hardware OpenGL** support and up-to-date drivers
 * Around 1 GB of free disk space
 
 ## Where your files are stored
 
-Settings, screenshots, demos, profiles and ghost recordings are **not** written to the installation folder. They go into your personal data directory:
+The launcher keeps profiles, settings, screenshots, demos and ghosts in a separate `user-data/<version>/baseq3r/` directory for each game version. Its base data directory is `%LOCALAPPDATA%/Q3RallyLauncher` on Windows, `~/Library/Application Support/Q3RallyLauncher` on macOS and `${XDG_DATA_HOME:-~/.local/share}/q3rally-launcher` on Linux. See the [launcher guide](https://github.com/Q3Rally-Team/q3rally/blob/master/docs/launcher.md).
+
+For manual installations, the game uses the following default locations.
 
 | Platform | Location |
 |---|---|
