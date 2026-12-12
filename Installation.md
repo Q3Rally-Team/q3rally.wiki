@@ -4,6 +4,8 @@
 
 Get the Q3Rally Launcher for your operating system and CPU from the [official downloads page](https://www.q3rally.com/downloads/) or [ModDB](https://www.moddb.com/games/q3rally/downloads). Windows and Linux builds are available for 32-bit and 64-bit x86. macOS builds are available for Intel and Apple Silicon.
 
+Launcher v0.5.2 opens links in package descriptions and release notes in your default browser. It also uses the Q3Rally logo as its application icon. [Launcher v0.5.2 source](https://github.com/Q3Rally-Team/q3rally/tree/launcher-v0.5.2)
+
 Extract the entire launcher ZIP, start the launcher, select the stable game version and choose **Install**. The launcher can also update, verify or repair the install. Q3Rally runs as a standalone game.
 
 For a manual installation, get the full game package from [GitHub Releases](https://github.com/Q3Rally-Team/q3rally/releases) and extract it to its own directory.

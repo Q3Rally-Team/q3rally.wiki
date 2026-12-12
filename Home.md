@@ -4,7 +4,7 @@
 
 Q3Rally is a free, standalone car combat and racing game built on the [ioquake3](https://ioquake3.org) engine. You can do clean lap racing, armed races, demolition derbies, and team modes like Capture the Flag, King of the Hill and car football (Autoball 🧪), all behind the wheel.
 
-The latest game release is [**v0.9**](https://github.com/Q3Rally-Team/q3rally/releases/tag/v0.9). **Launcher v0.5.1** is available for Windows, Linux and macOS. See [Installation](Installation) and the [v0.9 guide](v0.9-Preview).
+The latest game release is [**v0.9**](https://github.com/Q3Rally-Team/q3rally/releases/tag/v0.9). [**Launcher v0.5.2**](https://www.q3rally.com/downloads/#cat-stable) is available for Windows, Linux and macOS. See [Installation](Installation) and the [v0.9 guide](v0.9-Preview).
 
 ---
 
