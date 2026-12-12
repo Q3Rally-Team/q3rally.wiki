@@ -2,6 +2,12 @@
 
 Q3Rally ships with a dedicated server binary and ready-made configs for every game mode.
 
+## Q3Rally v0.9 Dedicated Server Hotfix 1
+
+If your v0.9 dedicated server hosts Drag Race, install [Dedicated Server Hotfix 1](https://github.com/Q3Rally-Team/q3rally/releases/tag/v0.9-dedicated-hotfix.1). It fixes shifts being dropped by the dedicated server during Drag Race. Players can keep using the existing v0.9 client and Launcher.
+
+Choose the archive for your server's OS and CPU. Verify its SHA-256, stop the server, and back up the original executable before updating. Keep your existing game data, server configuration and Ladder credentials. The archive includes platform-specific installation and rollback instructions.
+
 ## Starting a server
 
 | Platform | Command |
