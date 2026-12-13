@@ -45,6 +45,33 @@ sudo bash install.sh operator instances.json managed.json
 
 For a first installation with monitoring only, use `sudo bash install.sh operator instances.json`. Updating the dashboard keeps existing game processes running. Each game's player and bot controls become available after its next restart.
 
+## Setup assistant and maintenance updates
+
+Use the [Server Admin maintenance update](https://github.com/P3rlE/q3rally_website/tree/2bfc9099c2c47ba3f10a193a16c6a01c4ce76b83/serveradmin) for the setup assistant, rotation history, weekly scheduling and Ladder warnings below. Copy the full directory to the Linux host and use that copy for setup and installation.
+
+### Discover running game servers
+
+Run the assistant as root so it can match loopback UDP listeners to their systemd units. The host needs `ss` from iproute2.
+
+```bash
+sudo python3 setup.py --operator operator
+```
+
+The preflight prints the instances it found and why an instance may only qualify for monitoring. To generate a configuration, supply a new directory. Opt in to maintenance with each eligible game port you want to manage.
+
+```bash
+sudo python3 setup.py --operator operator --manage 27960 --output ./generated
+sudo bash install.sh operator generated/instances.json generated/managed.json
+```
+
+Use your own SSH login and port. Review the generated files before running the installer. Repeat `--manage PORT` for additional eligible games. Discovered instances without that option are monitored. The assistant generates only `instances.json` if you leave out all `--manage` options.
+
+### Rotation history, restarts and Ladder
+
+- Open **History** in the rotation editor to compare recent backups with the current saved rotation. Restoring keeps the rest of the server config and backs up the replaced rotation. The restored rotation loads on the next restart.
+- For a weekly restart, set the first date and time and select **Weekly**. The host keeps that local time in the selected time zone and checks that no human players are connected before restarting. The game attempts to warn connected players within five minutes of the scheduled time and again when maintenance is due. It needs the local console attached for these notices. A successful restart schedules the next occurrence. A failed restart pauses the plan.
+- The Ladder panel displays a warning after two consecutive failed attempts or a dropped upload. It shows the latest recorded reason and HTTP code when available. A successful upload clears the warning.
+
 ## Example editable rotation
 
 Keep the existing hostname, limits that apply server-wide and Ladder configuration above the rotation. Put a consecutive `d1`, `d2`, … loop at the end of `rollout.cfg`, followed by `vstr d1`. Use installed maps that support the selected mode.
