@@ -16,6 +16,7 @@
 
 **🖥️ Server Admins**
 * [Dedicated Server](Dedicated-Server)
+* [Server Admin Dashboard](Server-Admin)
 * [Server Configuration](Server-Configuration)
 * [Ladder Server Setup](Ladder-Server-Setup)
 

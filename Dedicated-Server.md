@@ -21,6 +21,10 @@ The default port is **27960/UDP**. Use `+set net_port <port>` to run several ser
 
 > ⚠️ **Single Player** (`g_gametype 2`) is local only and can't be run on a dedicated server.
 
+## Server Admin dashboard
+
+On Linux, use the [Server Admin dashboard](Server-Admin) to monitor your dedicated servers over SSH. Supported v0.9 instances also offer map rotation editing, scheduled restarts and player or bot controls. The guide covers the host requirements, JSON configuration and SSH tunnel.
+
 ## Ready-made configs
 
 These configs are in the `baseq3r` folder. Use one as is, or copy it and adjust it.
